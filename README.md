@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://mellow-data-portal.pages.dev">Live Portal</a> &middot;
-  <a href="https://mellow-edge-api.seris-omarchakib.workers.dev/openapi.json">OpenAPI 3.1</a> &middot;
+  <a href="https://mellow-edge-api.mellow-data.workers.dev/openapi.json">OpenAPI 3.1</a> &middot;
   <a href="https://rapidapi.com/ealncat/api/mellow-verified-b2b-and-regulatory-data">RapidAPI</a> &middot;
   <a href="https://zylalabs.com/api-marketplace/company+data/mellow+verified+industrial+regulatory+b2b+data+api/15818">Zyla Hub (#15818)</a> &middot;
   <a href="https://api.market/store/mellow-data">API.market (mellow-data-api)</a>
@@ -38,7 +38,7 @@ All six tables are indexed with SQLite FTS5 on Cloudflare D1 and refreshed weekl
 The server runs over Streamable HTTP (`POST` JSON-RPC 2.0) at:
 
 ```text
-https://mellow-edge-api.seris-omarchakib.workers.dev/mcp
+https://mellow-edge-api.mellow-data.workers.dev/mcp
 ```
 
 No API key is needed to start. Unauthenticated requests run in 5-row preview mode. Pass a paid key in `X-API-Key` for up to 100 rows per request.
@@ -52,7 +52,7 @@ Add this entry to your `claude_desktop_config.json` or `.cursor/mcp.json`:
   "mcpServers": {
     "mellow-data": {
       "type": "http",
-      "url": "https://mellow-edge-api.seris-omarchakib.workers.dev/mcp"
+      "url": "https://mellow-edge-api.mellow-data.workers.dev/mcp"
     }
   }
 }
@@ -67,7 +67,7 @@ Add this entry to `.vscode/mcp.json`:
   "servers": {
     "mellow-data": {
       "type": "http",
-      "url": "https://mellow-edge-api.seris-omarchakib.workers.dev/mcp"
+      "url": "https://mellow-edge-api.mellow-data.workers.dev/mcp"
     }
   }
 }
@@ -82,7 +82,7 @@ Include `X-API-Key` in `headers` to raise the per-request row limit from 5 to 10
   "mcpServers": {
     "mellow-data": {
       "type": "http",
-      "url": "https://mellow-edge-api.seris-omarchakib.workers.dev/mcp",
+      "url": "https://mellow-edge-api.mellow-data.workers.dev/mcp",
       "headers": {
         "X-API-Key": "YOUR_API_KEY"
       }
@@ -100,27 +100,27 @@ Every dataset is also available directly over HTTPS JSON.
 Check live status and row counts:
 
 ```bash
-curl -s "https://mellow-edge-api.seris-omarchakib.workers.dev/v1/health"
+curl -s "https://mellow-edge-api.mellow-data.workers.dev/v1/health"
 ```
 
 Run a free 5-row preview query:
 
 ```bash
-curl -s "https://mellow-edge-api.seris-omarchakib.workers.dev/v1/brands?app=klaviyo&limit=3"
+curl -s "https://mellow-edge-api.mellow-data.workers.dev/v1/brands?app=klaviyo&limit=3"
 ```
 
 Pass an API key for higher limits:
 
 ```bash
 curl -s -H "X-API-Key: YOUR_API_KEY" \
-  "https://mellow-edge-api.seris-omarchakib.workers.dev/v1/dot-bids?state=FL&q=asphalt&limit=50"
+  "https://mellow-edge-api.mellow-data.workers.dev/v1/dot-bids?state=FL&q=asphalt&limit=50"
 ```
 
 ### Discovery Endpoints
 
-- OpenAPI 3.1 spec: `https://mellow-edge-api.seris-omarchakib.workers.dev/openapi.json`
-- MCP server card: `https://mellow-edge-api.seris-omarchakib.workers.dev/.well-known/mcp/server-card.json`
-- LLM index: `https://mellow-edge-api.seris-omarchakib.workers.dev/llms.txt`
+- OpenAPI 3.1 spec: `https://mellow-edge-api.mellow-data.workers.dev/openapi.json`
+- MCP server card: `https://mellow-edge-api.mellow-data.workers.dev/.well-known/mcp/server-card.json`
+- LLM index: `https://mellow-edge-api.mellow-data.workers.dev/llms.txt`
 
 ---
 
