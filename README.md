@@ -5,7 +5,7 @@
 <h1 align="center">Mellow Data MCP</h1>
 
 <p align="center">
-  Structured APIs for hard-to-parse public records. Six weekly-updated datasets (82,449 live rows) over REST and Streamable HTTP MCP.
+  Structured APIs for hard-to-parse public records. Six weekly-updated datasets (88,476 live rows) over REST and Streamable HTTP MCP.
 </p>
 
 <p align="center">
@@ -28,8 +28,8 @@ All six tables are indexed with SQLite FTS5 on Cloudflare D1 and refreshed weekl
 | Corporate Ecommerce Brands | 30,330 | `search_brands` | `GET /v1/brands` | Shopify and WooCommerce stores with installed apps and corporate entity details. |
 | UK Company Filings | 4,991 | `search_uk_filings` | `GET /v1/uk-filings` | Private UK Companies House PDF financial statements with parsed balance-sheet figures in GBP. |
 | B2B Podcast Sponsors | 4,754 | `search_podcast_sponsors` | `GET /v1/podcasts` | B2B podcast sponsor mentions, promo codes, and domains (`4,200` show-notes + `554` Whisper audio transcripts). |
-| US EPA Pesticide Labels | 4,257 | `search_epa_pesticide_labels` | `GET /v1/epa-labels` | US EPA PPLS pesticide label rules with approved crop sites plus signal words and re-entry intervals. |
-| US State DEQ Air Permits | 3,721 | `search_deq_air_permits` | `GET /v1/deq-permits` | US state DEQ Title V emission units with pollutant limits and data center backup generators. |
+| US EPA Pesticide Labels | 9,244 | `search_epa_pesticide_labels` | `GET /v1/epa-labels` | US EPA PPLS pesticide label rules with approved crop sites plus signal words and re-entry intervals. |
+| US State DEQ Air Permits | 4,761 | `search_deq_air_permits` | `GET /v1/deq-permits` | US state DEQ Title V emission units with pollutant limits and data center backup generators. |
 
 ---
 
