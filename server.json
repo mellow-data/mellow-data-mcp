@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mellow-data/mellow-data-mcp",
   "title": "Mellow Data MCP",
-  "description": "Structured REST API and Streamable HTTP MCP for 6 weekly-updated public record datasets on Cloudflare Edge.",
+  "description": "Structured REST API and Remote MCP for 6 weekly public record datasets on Cloudflare Edge.",
   "version": "1.1.2",
   "websiteUrl": "https://mellowdata.net",
   "repository": {
