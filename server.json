@@ -4,14 +4,14 @@
   "title": "Mellow Data MCP",
   "description": "Clean APIs for hard-to-parse public data. Six weekly-updated datasets over Streamable HTTP MCP.",
   "version": "1.1.1",
-  "websiteUrl": "https://mellow-data-portal.pages.dev",
+  "websiteUrl": "https://mellowdata.net",
   "repository": {
     "url": "https://github.com/mellow-data/mellow-data-mcp",
     "source": "github"
   },
   "icons": [
     {
-      "src": "https://mellow-data-portal.pages.dev/logo.png",
+      "src": "https://mellowdata.net/logo.png",
       "mimeType": "image/png",
       "sizes": [
         "512x512"
@@ -21,7 +21,7 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://mellow-edge-api.mellow-data.workers.dev/mcp",
+      "url": "https://api.mellowdata.net/mcp",
       "headers": [
         {
           "name": "X-API-Key",
