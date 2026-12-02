@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mellow-data/mellow-data-mcp",
   "title": "Mellow Data MCP",
-  "description": "Clean APIs for hard-to-parse public data. Six weekly-updated datasets over Streamable HTTP MCP.",
-  "version": "1.1.1",
+  "description": "Structured REST API and Streamable HTTP MCP for 6 weekly-updated public record datasets on Cloudflare Edge.",
+  "version": "1.1.2",
   "websiteUrl": "https://mellowdata.net",
   "repository": {
     "url": "https://github.com/mellow-data/mellow-data-mcp",
@@ -25,8 +25,8 @@
       "headers": [
         {
           "name": "X-API-Key",
-          "description": "Optional API key for paid tiers (up to 100 rows per request). Omit for free 5-row previews.",
-          "isRequired": false,
+          "description": "Mellow Data API key for querying datasets over MCP (also accepted via Authorization: Bearer).",
+          "isRequired": true,
           "isSecret": true
         }
       ]
